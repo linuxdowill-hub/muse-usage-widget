@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T10:49:05.258434+08:00",
+  "updated_at": "2026-12-30T13:49:03.742346+08:00",
   "plan": "free",
   "weekly": {
-    "used_pct": 35,
-    "remaining_pct": 65,
+    "used_pct": 36,
+    "remaining_pct": 64,
     "reset_text": "Jan 2 at 9:10 AM CST",
     "reset_iso": "2027-01-02T09:10:00+08:00",
     "reset_weekday": "Saturday",
-    "countdown": "2天22小时"
+    "countdown": "2天19小时"
   },
   "additional": {
     "used_pct": 13,
